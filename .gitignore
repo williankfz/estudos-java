@@ -1,16 +1,29 @@
-# Compiled class file
+# ===== Compilados / Build =====
 *.class
-
-# Log file
 *.log
-
-# BlueJ files
 *.ctxt
-
-# Mobile Tools for Java (J2ME)
 .mtj.tmp/
 
-# Package Files #
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# ===== Pacotes =====
 *.jar
 *.war
 *.nar
@@ -19,6 +32,49 @@
 *.tar.gz
 *.rar
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+# Mantém os wrappers do Maven/Gradle versionados
+!gradle/wrapper/gradle-wrapper.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# ===== IntelliJ IDEA =====
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+# ===== VS Code =====
+.vscode/
+.factorypath
+.classpath
+.project
+.settings/
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+# ===== Eclipse (o VS Code Java usa arquivos parecidos) =====
+.apt_generated
+.springBeans
+.sts4-cache
+
+# ===== Sistema operacional =====
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ===== Logs e arquivos temporários =====
 hs_err_pid*
 replay_pid*
+*.tmp
+*.bak
+*.swp
+*~
+
+# ===== Variáveis de ambiente / segredos =====
+.env
+*.env
+application-local.properties
+application-local.yml
